@@ -515,3 +515,150 @@
     font-size: 42px;
   }
 }
+
+
+/* MENU SECTION */
+
+.menu-section {
+  padding: 100px 7%;
+  background-color: #91A38F;
+}
+
+/* MENU HEADING */
+
+.menu-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.menu-subtitle {
+  color: #26352B;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.menu-heading h2 {
+  color: #26352B;
+  font-size: clamp(36px, 5vw, 55px);
+  margin-bottom: 18px;
+}
+
+.menu-intro {
+  color: #344638;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* MENU GRID */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* MENU CARD */
+
+.menu-card {
+  background-color: #F4EBDD;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(38, 53, 43, 0.15);
+}
+
+/* PRODUCT IMAGE */
+
+.menu-card-image {
+  height: 230px;
+  overflow: hidden;
+}
+
+.menu-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu-card:hover img {
+  transform: scale(1.06);
+}
+
+/* CARD CONTENT */
+
+.menu-card-content {
+  padding: 22px;
+}
+
+.menu-card-content h3 {
+  color: #3C342C;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.menu-card-content p {
+  color: #66594D;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: left;
+  margin-bottom: 22px;
+}
+
+/* PRICE AND ORDER BUTTON */
+
+.menu-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.menu-card-bottom span {
+  color: #26352B;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.menu-card-bottom a {
+  background-color: #26352B;
+  color: #F4EBDD;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 25px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.menu-card-bottom a:hover {
+  background-color: #C98756;
+}
+
+/* RESPONSIVE MENU */
+
+@media (max-width: 1000px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-section {
+    padding: 65px 6%;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-card-image {
+    height: 260px;
+  }
+}
