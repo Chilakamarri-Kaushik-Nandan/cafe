@@ -1,8 +1,16 @@
 :root {
   font-family: 'Inter', sans-serif;
 
-  color: #3C342C;
-  background-color: #F4EBDD;
+  /* AARSA COLOUR PALETTE */
+  --primary: #91A38F;
+  --secondary: #26352B;
+  --background: #F4EBDD;
+  --accent: #C98756;
+  --text: #3C342C;
+  --muted: #66594D;
+
+  color: var(--text);
+  background-color: var(--background);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
