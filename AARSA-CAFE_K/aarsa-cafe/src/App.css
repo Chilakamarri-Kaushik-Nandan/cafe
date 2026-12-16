@@ -947,3 +947,59 @@
     line-height: 1.6;
   }
 }
+
+
+/* =========================================
+   INTERACTIVE MOBILE NAVIGATION
+========================================= */
+
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: var(--secondary);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 650px) {
+
+  .navbar {
+    position: relative;
+    justify-content: space-between;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+
+    background-color: var(--background);
+    padding: 25px;
+
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    z-index: 100;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .navbar .reserve-btn {
+    display: none;
+  }
+}
