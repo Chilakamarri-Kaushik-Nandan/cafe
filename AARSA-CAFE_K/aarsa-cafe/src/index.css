@@ -1,0 +1,20 @@
+:root {
+  font-family: 'Inter', sans-serif;
+
+  color: #3C342C;
+  background-color: #F4EBDD;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
