@@ -34,10 +34,9 @@ function Hero() {
             </div>
 
             <div className="hero-image">
-                <img
-                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1000"
-                    alt="A warm and inviting coffee shop"
-                />
+                <div className="hero-placeholder">
+                    AARSA COFFEE EXPERIENCE
+                </div>
             </div>
 
         </section>

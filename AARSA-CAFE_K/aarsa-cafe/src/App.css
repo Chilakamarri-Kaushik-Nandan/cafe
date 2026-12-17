@@ -143,6 +143,8 @@
   max-width: 550px;
 }
 
+
+
 .hero-image img {
   width: 100%;
   height: 450px;
@@ -1002,4 +1004,189 @@
   .navbar .reserve-btn {
     display: none;
   }
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--accent);
+}
+
+/* ACTIVE NAVIGATION LINK */
+
+.nav-links a {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-links a.active-link {
+  color: var(--accent);
+}
+
+.nav-links a.active-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  transform: scaleX(1);
+}
+
+/* PREMIUM DARK NAVBAR */
+
+.navbar {
+  background-color: var(--secondary);
+}
+
+.navbar .logo {
+  color: var(--background);
+}
+
+.nav-links a {
+  color: var(--background);
+}
+
+.nav-links a.active-link {
+  color: var(--accent);
+}
+
+.menu-toggle {
+  color: var(--background);
+}
+
+/* MOBILE MENU BACKGROUND */
+
+@media (max-width: 650px) {
+  .nav-links {
+    background-color: var(--secondary);
+  }
+}
+
+
+/* =========================
+   AARSA OPENING ANIMATION
+========================= */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #91A38F;
+  animation: introFadeOut 1s ease 5s forwards;
+}
+
+.intro-content {
+  text-align: center;
+  animation: introReveal 1.5s ease forwards;
+}
+
+.intro-subtitle {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #26352B;
+  margin-bottom: 20px;
+}
+
+.intro-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(70px, 12vw, 130px);
+  font-weight: 600;
+  letter-spacing: 12px;
+  color: #F4EBDD;
+}
+
+.intro-logo span {
+  color: #C98756;
+}
+
+.intro-tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #26352B;
+  margin-top: 12px;
+}
+
+@keyframes introReveal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes introFadeOut {
+  to {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+/* WEBSITE VISIBILITY */
+
+.website-hidden {
+  visibility: hidden;
+}
+
+.website-visible {
+  visibility: visible;
+  animation: websiteReveal 0.8s ease forwards;
+}
+
+@keyframes websiteReveal {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* 3D COFFEE SCENE */
+
+.coffee-scene {
+  width: 100%;
+  height: 480px;
+  position: relative;
+}
+
+.hero-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--primary);
+  color: var(--secondary);
+  font-size: 20px;
+  letter-spacing: 3px;
 }
